@@ -217,7 +217,7 @@ vollen Funktionsumfang eines PVS:
 ## 5. Implikationen für Praxishub & Multi-PVS
 
 **Die 16 Capability-Domänen sind die Abstraktion** — sie gelten für jedes Dental-PVS.
-Charly (solutio, Firebird-DB) und DS-Win (DAMPSOFT) haben *dieselben* Domänen, nur andere
+Charly (solutio, PostgreSQL-DB laut Hersteller-Anleitung „PostgreSQL Upgrade Windows“) und DS-Win (DAMPSOFT) haben *dieselben* Domänen, nur andere
 Tabellen. Ein `PvsBackend`-Trait sollte **entlang der Domänen** geschnitten werden
 (z. B. `read_hkp_status`, `read_billing`, `write_note`, `file_document`), Z1 ist die
 erste Implementierung.
